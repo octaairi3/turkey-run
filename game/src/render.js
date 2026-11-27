@@ -404,6 +404,9 @@ function drawHud(ctx, world) {
   ctx.fillStyle = closeness > 0.75 ? '#e63946' : closeness > 0.45 ? '#f4a259' : '#7fb069';
   roundRect(ctx, 608, 40, Math.max(8, 156 * closeness), 14, 7);
   ctx.fill();
+  ctx.fillStyle = 'rgba(20, 12, 6, 0.55)';
+  roundRect(ctx, 788, 10, 160, 62, 10);
+  ctx.fill();
   ctx.fillStyle = '#fff';
   ctx.font = '13px sans-serif';
   ctx.fillText('M mute', 800, 34);
